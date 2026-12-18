@@ -93,6 +93,14 @@ This project demonstrates how data cleaning, feature engineering, exploratory an
 
 The analysis provides a structured view of operational trends and highlights areas where further investigation may support better shipment monitoring, logistics planning, and data quality improvements.
 
+### Dataset Information
+
+This project uses the SCMS Delivery History dataset (USAID Supply Chain Shipment Pricing Data).
+
+The original dataset is not included in this repository because its redistribution permissions have not yet been independently confirmed. The dataset should be obtained from its original source.
+
+All analysis, visualisations and findings presented in this project are based on the dataset used during the analysis.
+
 ---
 
 *This project was completed as a data analytics portfolio project.*
