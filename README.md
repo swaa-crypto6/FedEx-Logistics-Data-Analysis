@@ -203,3 +203,9 @@ FedEx_Logistics_Data_Analysis/
 This project demonstrates an end-to-end data analytics workflow, covering data cleaning, exploratory analysis, visualization, statistical hypothesis testing, business interpretation, and interactive dashboard development.
 
 The analysis provides insights into shipment delivery performance, transportation modes, vendor trends, and freight costs, supporting more informed logistics and supply chain decision-making.
+
+
+## Video Presentation
+
+Watch the FedEx Logistics and Supply Chain Analysis Presentation
+https://youtu.be/3e6FF0hUyCA
